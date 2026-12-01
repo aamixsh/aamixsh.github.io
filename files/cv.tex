@@ -48,7 +48,7 @@
 \newcommand{\iconlink}[3]{\href{#1}{\color{accent}#2\,#3}}
 
 % \section{Title}
-\renewcommand{\section}[1]{\par\vspace{8pt}%
+\renewcommand{\section}[1]{\par\vspace{6pt}%
   {\color{accent}\bfseries\footnotesize\MakeUppercase{#1}}\par\vspace{2.5pt}%
   {\color{hair}\hrule height 0.6pt}\vspace{6pt}}
 
@@ -59,7 +59,7 @@
 
 % \pub{Title}{Authors}{Venue and links}{Year}
 \newcommand{\pub}[4]{{\bfseries #1}\hfill{\color{muted}#4}\par
-  {\small #2\sep #3}\par\vspace{3.5pt}}
+  {\small #2\sep #3}\par\vspace{2.5pt}}
 
 \newenvironment{bullets}
   {\begin{list}{\color{muted}\textbullet}{\setlength{\leftmargin}{11pt}\setlength{\labelsep}{5pt}%
@@ -116,6 +116,8 @@
 \end{bullets}
 
 \section{Selected Publications}
+\pub{Looped Models Can Self-Correct}
+  {\me, Daniel Khashabi, Anqi Liu, Isak Etinger}{Research Note\sep\link{https://loop-self-correct.aamixsh.chatgpt.site}{note}\sep\link{https://x.com/i/status/2127794416370823275}{thread}}{2026}
 \pub{Enabling Dynamic Computation in Looped LMs}
   {\me, et al.}{Preprint\sep\link{https://arxiv.org/abs/2610.09013}{paper}\sep\link{https://x.com/i/status/2109660363792724158}{thread}}{2026}
 \pub{Steered LLM Activations are Non-Surjective}

@@ -55,18 +55,21 @@
   --bg: #ffffff; --fg: #111827; --muted: #6b7280; --faint: #9ca3af;
   --line: #e5e7eb; --accent: #1d4ed8; --accent-soft: #eef2ff;
   --oral: #c2410c; --oral-soft: #ffedd5;
+  --mats: #9f1d35; --mats-soft: #fde8ec;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0c0e13; --fg: #e5e7eb; --muted: #9ca3af; --faint: #6b7280;
     --line: #1f2430; --accent: #8ab4f8; --accent-soft: #162036;
     --oral: #fdba74; --oral-soft: #2e1a0c;
+    --mats: #f9a8b8; --mats-soft: #2c1219;
   }
 }
 :root[data-theme="dark"] {
   --bg: #0c0e13; --fg: #e5e7eb; --muted: #9ca3af; --faint: #6b7280;
   --line: #1f2430; --accent: #8ab4f8; --accent-soft: #162036;
   --oral: #fdba74; --oral-soft: #2e1a0c;
+    --mats: #f9a8b8; --mats-soft: #2c1219;
   color-scheme: dark;
 }
 :root[data-theme="light"] { color-scheme: light; }
@@ -149,6 +152,8 @@ ol { list-style: none; margin: 0; padding: 0; }
   font-size: 0.68rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase;
   color: var(--oral); background: var(--oral-soft); padding: 1px 8px; border-radius: 999px;
 }
+.badge.mats { display: inline-flex; align-items: center; gap: 5px; color: var(--mats); background: var(--mats-soft); }
+.badge.mats img { width: 12px; height: 12px; border-radius: 2px; }
 .more { font-size: 0.9rem; margin: 4px 0 0; }
 
 .xp li { display: grid; grid-template-columns: 92px 1fr; gap: 16px; margin-bottom: 22px; }
@@ -206,6 +211,14 @@ footer {
 <section id="publications">
   <h2>Selected publications</h2>
   <ol class="pubs">
+    <li>
+      <div>
+        <a class="t" href="https://loop-self-correct.aamixsh.chatgpt.site">Looped Models Can Self-Correct</a>
+        <div class="a"><b>Aayush Mishra</b>, Daniel Khashabi, Anqi Liu, Isak Etinger</div>
+        <div class="m"><span class="v">Research note 2026</span><span class="badge mats"><img src="images/logos/mats.png" alt="" width="12" height="12">MATS × OpenAI</span><a href="https://x.com/i/status/2127794416370823275">thread</a></div>
+      </div>
+      <a class="thumb" href="https://x.com/i/status/2127794416370823275" tabindex="-1" aria-hidden="true"><img src="images/thumbs/selfcorrect.jpg" alt="" width="400" height="225" loading="lazy" decoding="async"><span class="tag"><svg viewBox="0 0 24 24"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg>Thread</span></a>
+    </li>
     <li>
       <div>
         <a class="t" href="https://arxiv.org/abs/2610.09013">Enabling Dynamic Computation in Looped LMs</a>
